@@ -1,0 +1,17 @@
+body{
+    background-color: rgb(254, 223, 121);
+}
+h1{
+    color:  #663c06;
+}
+h2{
+    color: #000000;
+    background-color:  #bf873e;
+}
+h3{
+    color: #905701;
+}
+a{
+    color: #905701;
+    text-decoration: none;
+}
